@@ -1,5 +1,3 @@
-# spotify-streaming-prediction
-
 # 🎵 Spotify Streaming Tier Prediction using Machine Learning
 
 ## 📌 Project Overview
